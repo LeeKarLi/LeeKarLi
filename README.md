@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I am Kar Li 👋
 
 Final-year Bachelor of Applied Data Science student at Monash University Malaysia.
 
@@ -12,8 +12,9 @@ I am interested in using data analysis and machine learning to solve practical p
 - Data Visualisation
 
 ## Tools
-Python | SQL | R | MongoDB | Git | Jupyter | Google Colab
+Python | SQL | R | MongoDB | Git Notebook | Jupyter | Google Colab | Microsoft Excel
 
 ## Featured Projects
 - 📈 Stock Portfolio Analysis & Minimum Variance Portfolio
 - 🩺 Melanoma Image Classification using CNNs
+- 🏥 ICU Mortality Prediction and Clinical Data Analysis
