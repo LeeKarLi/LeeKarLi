@@ -1,20 +1,28 @@
-## Hi, I am Kar Li 👋
+# Kar Li
 
-Final-year Bachelor of Applied Data Science student at Monash University Malaysia.
+**Data Analyst / Business Analyst candidate · Applied Data Science**
 
-I am interested in using data analysis and machine learning to solve practical problems. My recent work includes financial data analysis, portfolio optimisation, and CNN-based medical image classification.
+My academic background is in Applied Data Science at Monash University Malaysia. I use Python to explore data, evaluate analytical approaches and communicate findings through project work.
 
-## Areas I'm working on
-- Exploratory Data Analysis
-- Machine Learning
-- Deep Learning
-- Statistical Modelling
-- Data Visualisation
+I am building a portfolio focused on clear questions, transparent methods and decision-relevant insights.
 
-## Tools
-Python | SQL | R | MongoDB | Git Notebook | Jupyter | Google Colab | Microsoft Excel
+## Selected academic work
 
-## Featured Projects
-- 📈 Stock Portfolio Analysis & Minimum Variance Portfolio
-- 🩺 Melanoma Image Classification using CNNs
-- 🏥 ICU Mortality Prediction and Clinical Data Analysis
+| Project | Analytical focus | My contribution |
+| --- | --- | --- |
+| [S&P 500 Portfolio Analysis](https://github.com/LeeKarLi/sp500-portfolio-optimisation) | Returns, volatility, correlations and portfolio construction | Exploratory analysis, data preparation and Minimum Variance Portfolio analysis within a group project. The repository currently contains the group report. |
+| [Melanoma Image Classification](https://github.com/LeeKarLi/melanoma-image-classification) | Transfer learning, class imbalance and evaluation trade-offs | Image preparation and experiments with three CNN architectures within a group project. The notebooks remain exploratory. |
+
+## Demonstrated tools and methods
+
+Python · pandas · NumPy · Matplotlib · PyTorch · Jupyter / Google Colab
+
+Exploratory data analysis · Data visualisation · Quantitative analysis · Model evaluation
+
+## Portfolio priorities
+
+- Improve the reproducibility and consistency of existing analyses.
+- Develop a business case study with SQL analysis, a dashboard and explicit KPI definitions.
+- Document business requirements, assumptions and acceptance criteria alongside analytical work.
+
+I am seeking opportunities in data analysis and business analysis.
