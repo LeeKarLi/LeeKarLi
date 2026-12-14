@@ -1,28 +1,30 @@
 # Kar Li
 
-**Data Analyst / Business Analyst candidate · Applied Data Science**
+**Applied Data Science · Seeking Data Science & Analytics Internships**
 
-My academic background is in Applied Data Science at Monash University Malaysia. I use Python to explore data, evaluate analytical approaches and communicate findings through project work.
+I study Applied Data Science at Monash University Malaysia. My academic project work covers financial data analysis and machine learning, with an emphasis on data preparation, model evaluation and clear reporting.
 
-I am building a portfolio focused on clear questions, transparent methods and decision-relevant insights.
+## Selected academic projects
 
-## Selected academic work
+### [Melanoma Image Classification](https://github.com/LeeKarLi/melanoma-image-classification)
 
-| Project | Analytical focus | My contribution |
-| --- | --- | --- |
-| [S&P 500 Portfolio Analysis](https://github.com/LeeKarLi/sp500-portfolio-optimisation) | Returns, volatility, correlations and portfolio construction | Exploratory analysis, data preparation and Minimum Variance Portfolio analysis within a group project. The repository currently contains the group report. |
-| [Melanoma Image Classification](https://github.com/LeeKarLi/melanoma-image-classification) | Transfer learning, class imbalance and evaluation trade-offs | Image preparation and experiments with three CNN architectures within a group project. The notebooks remain exploratory. |
+Exploratory image-classification experiments with ResNet18, DenseNet121 and EfficientNet-B0, examining transfer learning, class imbalance and evaluation trade-offs.
 
-## Demonstrated tools and methods
+**My contribution:** Image preparation, class-imbalance investigation and model experiments within a university group project.
 
-Python · pandas · NumPy · Matplotlib · PyTorch · Jupyter / Google Colab
+[View the notebooks and methodology](https://github.com/LeeKarLi/melanoma-image-classification#repository-contents)
 
-Exploratory data analysis · Data visualisation · Quantitative analysis · Model evaluation
+### [S&P 500 Portfolio Analysis](https://github.com/LeeKarLi/sp500-portfolio-optimisation)
 
-## Portfolio priorities
+An academic group study of equity returns, volatility, correlations and portfolio construction.
 
-- Improve the reproducibility and consistency of existing analyses.
-- Develop a business case study with SQL analysis, a dashboard and explicit KPI definitions.
-- Document business requirements, assumptions and acceptance criteria alongside analytical work.
+**My contribution:** Exploratory analysis, data preparation and Minimum Variance Portfolio analysis. The repository presents the team's report.
 
-I am seeking opportunities in data analysis and business analysis.
+[Read the report](https://github.com/LeeKarLi/sp500-portfolio-optimisation/blob/main/Quantitative%20Portfolio%20Optimization%20Report.pdf) · [Project scope and methodology](https://github.com/LeeKarLi/sp500-portfolio-optimisation#analytical-approach)
+
+## Technical focus
+
+**Data analysis:** Python, pandas, NumPy and Matplotlib  
+**Machine learning:** scikit-learn, PyTorch and torchvision  
+**Methods:** Exploratory data analysis, data visualisation, transfer learning and model evaluation  
+**Environment:** Jupyter notebooks and Google Colab
